@@ -27,7 +27,7 @@ export default class AdminViragokController
             console.log(event.detail)
             console.log(this.#viraglista)
             
-            this.#adminviragokModel.torol(event.detail.id);
+            this.#adminviragokModel.torol(event.detail);
 
             this.#viraglista = this.#adminviragokModel.getLista();
 
