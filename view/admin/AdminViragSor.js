@@ -34,7 +34,7 @@ export default class AdminViragSor
     {
         this.#gombElem.addEventListener("click", ()=> {
             console.log("Törlés")
-            let esemeny = new CustomEvent("torol", {detail:this.#obj.id})
+            let esemeny = new CustomEvent("torol", { detail: { id: this.#obj.id } });
             window.dispatchEvent(esemeny)
         })
     }

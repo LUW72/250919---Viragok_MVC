@@ -27,10 +27,13 @@ export default class AdminViragokController
             console.log(event.detail)
             console.log(this.#viraglista)
             
-            this.#adminviragokModel.torol(event.id);
+            this.#adminviragokModel.torol(event.detail.id);
 
             this.#viraglista = this.#adminviragokModel.getLista();
+
             new AdminViragok(this.#viraglista, this.#szuloElem);
         });
-    }    
+    }
+    
+    
 }

@@ -21,6 +21,6 @@ export default class AdminViragokModel
 
         let index = this.#viragLista.findIndex((elem) => elem.id === id);
 
-        this.#viragLista.splice(index.id, 1);
+        this.#viragLista.splice(index, 1);
     }
 }
